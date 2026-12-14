@@ -1,0 +1,22 @@
+{
+  "name": "tholaindhu-ponavargal-lyric-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "11th Std Tamil memory poem 'தொலைந்து போனவர்கள்' (Kavikko Abdul Rahman) — Remotion karaoke lyric video",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render TholaindhuPonavargal out/tholaindhu-ponavargal.mp4",
+    "still": "remotion still TholaindhuPonavargal out/still.png --frame=1300",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
